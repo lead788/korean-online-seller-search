@@ -1,0 +1,52 @@
+{
+  "name": "korean-online-seller-search",
+  "version": "1.0.0",
+  "description": "통신판매업을 하는 온라인 셀러·쇼핑몰 사업자를 조건으로 찾는 Node.js 라이브러리 | Search Korean online sellers and e-commerce business operators by condition.",
+  "keywords": [
+    "korean",
+    "korea",
+    "online-seller",
+    "ecommerce-business",
+    "mail-order-business",
+    "온라인셀러",
+    "쇼핑몰사업자",
+    "통신판매업",
+    "스마트스토어사업자",
+    "셀러검색",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/biz_search_seller?utm_source=npm&utm_medium=lib&utm_campaign=korean-online-seller-search",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-online-seller-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-online-seller-search/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
